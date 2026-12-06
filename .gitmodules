@@ -1,0 +1,3 @@
+[submodule "integrador-back"]
+	path = integrador-back
+	url = https://github.com/gustavozimmer/integrador-back.git
